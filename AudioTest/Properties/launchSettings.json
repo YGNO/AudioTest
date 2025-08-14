@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "AudioTest (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "AudioTest (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
